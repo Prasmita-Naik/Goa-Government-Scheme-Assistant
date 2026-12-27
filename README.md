@@ -1,6 +1,6 @@
 # Goa Government Scheme Assistant
 
-An AI-powered Retrieval-Augmented Generation (RAG) application that answers questions using information retrieved from a government scheme PDF.
+An Retrieval-Augmented Generation (RAG) application that answers questions using information retrieved from a government scheme PDF.
 
 ## Tech stack
 
